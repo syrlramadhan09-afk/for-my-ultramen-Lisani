@@ -1,0 +1,131 @@
+‎<!DOCTYPE html>
+‎<html>
+‎<head>
+‎<meta charset="UTF-8">
+‎<title>For My Ultramen ❤️</title>
+‎
+‎<style>
+‎body{
+‎  margin:0;
+‎  font-family: 'Arial', sans-serif;
+‎  text-align:center;
+‎  overflow:hidden;
+‎}
+‎
+‎#opening{
+‎  background:black;
+‎  color:white;
+‎  height:100vh;
+‎  display:flex;
+‎  justify-content:center;
+‎  align-items:center;
+‎  flex-direction:column;
+‎}
+‎
+‎button{
+‎  padding:15px 30px;
+‎  font-size:18px;
+‎  border:none;
+‎  border-radius:30px;
+‎  background:pink;
+‎  cursor:pointer;
+‎}
+‎
+‎#main{
+‎  display:none;
+‎  background:url('https://i.imgur.com/8Km9tLL.jpg') no-repeat center center/cover;
+‎  height:100vh;
+‎  overflow:auto;
+‎  backdrop-filter:blur(6px);
+‎  color:white;
+‎  padding:40px 20px;
+‎}
+‎
+‎.content{
+‎  background:rgba(0,0,0,0.5);
+‎  padding:25px;
+‎  border-radius:20px;
+‎  max-width:600px;
+‎  margin:auto;
+‎}
+‎
+‎.heart{
+‎  position:fixed;
+‎  top:-10px;
+‎  animation:fall 5s linear infinite;
+‎}
+‎
+‎@keyframes fall{
+‎  to{ transform:translateY(100vh); }
+‎}
+‎</style>
+‎</head>
+‎
+‎<body>
+‎
+‎<div id="opening">
+‎<h1>Klik kalau sayang aa ❤️</h1>
+‎<button onclick="checkPass()">Masuk</button>
+‎</div>
+‎
+‎<div id="main">
+‎<div class="content">
+‎
+‎<h2>For My Ultramen 🤍</h2>
+‎
+‎<p>
+‎Heii, happy level up day sayangku 🥳<br><br>
+‎
+‎Di hari spesial ini, aa cuma mau neng buat doa terbaik. Semoga dengan bertambahnya usia, iman neng makin sempurna, ibadahnya makin rajin, selalu Allah kasih kesehatan, umur panjang, hati yang tenang, dan kebahagiaan tanpa habis. Semoga semua doa dan cita-cita neng terwujud dan dimudahkan dalam setiap urusannya. Aamiin.<br><br>
+‎
+‎Aa bersyukur banget bisa kenal dan dipertemukan sama neng. Jujur, aa selalu takut kehilangan neng karena aa sudah kasih seluruh perasaan aa sepenuhnya ke neng. Aa sayang banget sama neng.<br><br>
+‎
+‎Aa selalu bangga dengan setiap pencapaian neng, sekecil apa pun itu. Walaupun kadang neng tengil banget dan bikin aa gemes 😊<br><br>
+‎
+‎Semoga aa bisa terus terlibat dalam hidup neng, terus nemenin dan selalu ada, sampai kapan pun Allah izinkan.<br><br>
+‎
+‎🤍<br>
+‎Love you more, geulis 🤍
+‎</p>
+‎
+‎<div style="margin-top:30px;">
+‎<iframe style="border-radius:12px" 
+‎src="https://open.spotify.com/embed/track/1zFaLYA10ImwEejge3F5nm" 
+‎width="100%" 
+‎height="152" 
+‎frameBorder="0" 
+‎allowfullscreen="" 
+‎allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+‎</iframe>
+‎</div>
+‎
+‎</div>
+‎</div>
+‎
+‎<script>
+‎function checkPass(){
+‎  var pass = prompt("Masukkan password dulu ❤️");
+‎  if(pass === "nina"){
+‎    document.getElementById("opening").style.display="none";
+‎    document.getElementById("main").style.display="block";
+‎    startHearts();
+‎  } else {
+‎    alert("Password salah 😝");
+‎  }
+‎}
+‎
+‎function startHearts(){
+‎  setInterval(function(){
+‎    var heart=document.createElement("div");
+‎    heart.className="heart";
+‎    heart.innerHTML="❤️";
+‎    heart.style.left=Math.random()*100+"vw";
+‎    heart.style.fontSize=(20+Math.random()*30)+"px";
+‎    document.body.appendChild(heart);
+‎    setTimeout(()=>heart.remove(),5000);
+‎  },300);
+‎}
+‎</script>
+‎
+‎</body>
+‎</html>
